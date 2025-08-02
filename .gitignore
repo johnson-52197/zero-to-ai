@@ -1,0 +1,13 @@
+.DS_Store
+
+portfolio/
+.venv/
+
+.ipynb_checkpoints/
+
+*.csv
+*.txt
+*.feat
+*.json
+*.pth
+*.vocab
