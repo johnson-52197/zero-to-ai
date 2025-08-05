@@ -5,6 +5,8 @@ portfolio/
 
 .ipynb_checkpoints/
 
+*.log
+*.sh
 *.csv
 *.txt
 *.feat
